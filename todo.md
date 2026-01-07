@@ -1,10 +1,10 @@
 # Loyalty Stat
 Needs to apply to all crew, starts at 50 on scale 0-100 like standard health. Bar on right side of crew portrait, colored red -> yellow -> green like health + text tooltip on hover.
-Mutinous: 0-10, chance to turn against you at the beginning of every fight and become an enemy
-Disloyal: 11-30, small chance to refuse any orders (higher chance for dangerous orders like fighting fire/fixing breaches/fighting enemies) or run away if a ship of their race jumps away alive during battle
-Neutral: 31-70, small chance to refuse dangerous orders, won't run away
-Loyal: 70-99, extremely small chance to refuse dangerous orders
-Ride Or Die: 100, bar turns gold or white? stat no longer decreases + will never refuse orders
+- Mutinous: 0-10, chance to turn against you at the beginning of every fight and become an enemy
+- Disloyal: 11-30, small chance to refuse any orders (higher chance for dangerous orders like fighting fire/fixing breaches/fighting enemies) or run away if a ship of their race jumps away alive during battle
+- Neutral: 31-70, small chance to refuse dangerous orders, won't run away
+- Loyal: 70-99, extremely small chance to refuse dangerous orders
+- Ride Or Die: 100, bar turns gold or white? stat no longer decreases + will never refuse orders
 
 Crew should start with a loyalty score based on their species' friendliness to the Federation.
 
